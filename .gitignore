@@ -1,0 +1,33 @@
+# Environments & Local Configs
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# Python Cache & Compilation
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local SQLite Database
+database/*.db
+
+# Local Debug Emails
+debug_emails/
+
+# OS Files
+.DS_Store
+Thumbs.db
